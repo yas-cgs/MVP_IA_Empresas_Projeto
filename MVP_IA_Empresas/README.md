@@ -25,18 +25,17 @@ A análise tem caráter exploratório e descritivo, sem treinamento de modelos o
 
 ## Estrutura
 
-- [MVP_IA_Empresas_Template.ipynb](MVP_IA_Empresas_Template.ipynb) é o notebook principal, com código, tabelas e cinco figuras que você poderá visualizar.
-- [Rascunhos_Revisao_MVP_IA_Empresas.md](Rascunhos_Revisao_MVP_IA_Empresas.md) reúne as evidências e os textos usados na revisão.
+- [MVP_IA_Empresas_Simplificado.ipynb](MVP_IA_Empresas_Simplificado.ipynb) é o notebook principal, com código, tabelas e quatro figuras que você poderá visualizar.
 - `dados/` guarda cópias extraídas dos microdados e das tabelas oficiais.
 - `documentacao/` reúne fontes, questionário, metodologia e dicionário público.
-- `saidas_template/` reúne os arquivos analíticos, as tabelas, as figuras e os registros de execução exportados.
+- `saidas_simplificado/` reúne os arquivos analíticos, as tabelas, as figuras e os registros de execução exportados.
 - `requirements.txt` fixa as versões das bibliotecas de análise.
 - `historico/` guarda o backup, o roteiro técnico, as versões anteriores e seus resultados. A pasta é local e está no `.gitignore`.
 
 ## Como executar
 
 Google Colab
-Abra `MVP_IA_Empresas_Template.ipynb` no Google Colab, salve uma cópia editável e execute todas as células em ordem.
+Abra `MVP_IA_Empresas_Simplificado.ipynb` no Google Colab, salve uma cópia editável e execute todas as células em ordem.
 
 VS Code
 Baixe o projeto pelo GitHub em Code → Download ZIP, extraia os arquivos e abra a pasta no VS Code. É necessário ter Python instalado e as extensões Python e Jupyter habilitadas.
@@ -44,10 +43,10 @@ Baixe o projeto pelo GitHub em Code → Download ZIP, extraia os arquivos e abra
 No terminal da pasta do projeto, instale as dependências:
 python -m pip install -r requirements.txt ipykernel
 
-Abra MVP_IA_Empresas_Template.ipynb, selecione o ambiente Python em que instalou as dependências como kernel e execute todas as células em ordem.
+Abra MVP_IA_Empresas_Simplificado.ipynb, selecione o ambiente Python em que instalou as dependências como kernel e execute todas as células em ordem.
 
 Dados e resultados
-A execução exige acesso à Internet. As entradas atuais são três URLs públicas da fonte. O notebook baixa e verifica os pacotes, registra as versões das bibliotecas e cria a pasta saidas_template/ com os resultados.
+A execução exige acesso à Internet. As entradas atuais são três URLs públicas da fonte. O notebook baixa e verifica os pacotes, registra as versões das bibliotecas e cria a pasta saidas_simplificado/ com os resultados.
 
 
 ## Metodologia

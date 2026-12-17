@@ -12,7 +12,7 @@
   "erros_dominios_ids_pesos": 0,
   "maior_diferenca_micro_vs_oficial_pp": 0.01071693611266511,
   "figuras": 4,
-  "interpretacoes_autora_incorporadas": false,
+  "interpretacoes_presentes": true,
   "template_oficial_aplicado": true,
   "versoes": {
     "Python": "3.11.14",
