@@ -6,20 +6,24 @@ Projeto acadêmico descritivo com os microdados públicos da TIC Empresas 2025 e
 
 ## Situação
 
-O notebook está adaptado ao template oficial e contém as interpretações, respostas e conclusão para revisão da autora. Ainda faltam a revisão autoral, a declaração final de contribuições, o preenchimento dos dados de entrega e a publicação e execução final no Colab.
+O notebook está adaptado ao template oficial fornecida pela IES PUC Rio.
 
-## Perguntas
+## Perguntas analisadas na pesquisa 
 
-1. Como a proporção de empresas usuárias de IA mudou entre 2024 e 2025?
-2. Como a adoção varia por porte e setor em 2025?
-3. Quais aplicações de IA aparecem nas atividades empresariais?
-4. Quais barreiras são registradas nas respostas das empresas não usuárias?
+A escolha do tema surgiu do interesse em entender como as empresas brasileiras estão incorporando a inteligência artificial às suas atividades. A expansão dessas ferramentas também traz dúvidas sobre como orientar seu uso, preparar os profissionais e avaliar suas possibilidades e limitações.
 
-O objetivo é exploratório e descritivo, sem treinamento de modelos ou inferência causal.
+O projeto busca abrir um debate sobre essas questões a partir dos dados da pesquisa TIC Empresas, considerando as seguintes perguntas:
+
+ 1. Como a proporção de empresas que utilizam IA mudou entre 2024 e 2025?
+ 2. Como a adoção varia conforme o porte e o setor de atividade em 2025?
+ 3. Em quais atividades as empresas utilizam IA?
+ 4. Quais dificuldades são relatadas pelas empresas que não utilizam essas tecnologias?
+
+A análise tem caráter exploratório e descritivo, sem treinamento de modelos ou avaliação de relações causais. O objetivo é organizar evidências sobre a adoção, as aplicações e as barreiras ao uso de IA nas empresas pesquisadas, contribuindo para a discussão sobre orientação, capacitação e uso responsável dessas tecnologias.
 
 ## Estrutura
 
-- [MVP_IA_Empresas_Template.ipynb](MVP_IA_Empresas_Template.ipynb) é o notebook principal, com código, tabelas e cinco figuras.
+- [MVP_IA_Empresas_Template.ipynb](MVP_IA_Empresas_Template.ipynb) é o notebook principal, com código, tabelas e cinco figuras que você poderá visualizar.
 - [Rascunhos_Revisao_MVP_IA_Empresas.md](Rascunhos_Revisao_MVP_IA_Empresas.md) reúne as evidências e os textos usados na revisão.
 - `dados/` guarda cópias extraídas dos microdados e das tabelas oficiais.
 - `documentacao/` reúne fontes, questionário, metodologia e dicionário público.
@@ -29,9 +33,20 @@ O objetivo é exploratório e descritivo, sem treinamento de modelos ou inferên
 
 ## Como executar
 
-Abra `MVP_IA_Empresas_Template.ipynb` no Google Colab, salve uma cópia editável e execute todas as células em ordem. As entradas atuais são três URLs públicas da fonte. O notebook baixa e verifica os pacotes e cria `saidas_template/` no diretório da execução.
+Google Colab
+Abra `MVP_IA_Empresas_Template.ipynb` no Google Colab, salve uma cópia editável e execute todas as células em ordem.
 
-Para a publicação da disciplina, baixe os três ZIPs originais listados em C02, preserve os bytes e publique os pacotes em `dados/`. Depois atualize as três entradas de `FONTES` com as URLs raw correspondentes. Os hashes esperados estão no notebook e em [documentacao/fontes.md](documentacao/fontes.md). O notebook registra as versões das bibliotecas em cada execução.
+VS Code
+Baixe o projeto pelo GitHub em Code → Download ZIP, extraia os arquivos e abra a pasta no VS Code. É necessário ter Python instalado e as extensões Python e Jupyter habilitadas.
+
+No terminal da pasta do projeto, instale as dependências:
+python -m pip install -r requirements.txt ipykernel
+
+Abra MVP_IA_Empresas_Template.ipynb, selecione o ambiente Python em que instalou as dependências como kernel e execute todas as células em ordem.
+
+Dados e resultados
+A execução exige acesso à Internet. As entradas atuais são três URLs públicas da fonte. O notebook baixa e verifica os pacotes, registra as versões das bibliotecas e cria a pasta saidas_template/ com os resultados.
+
 
 ## Metodologia
 
@@ -39,17 +54,14 @@ O recorte mantém 31 colunas de uma base pública com 4.171 registros e 327 colu
 
 Os percentuais principais seguem os denominadores de divulgação: total de empresas para adoção, usuárias para aplicações e não usuárias para barreiras. As contagens de entrevistas são apresentadas sem peso. A alternativa condicionada às respostas válidas é mostrada separadamente: ela não responde à mesma pergunta que o percentual sobre o grupo de divulgação. A ausência de menção não prova ausência de barreira.
 
-A comparação temporal utiliza as tabelas oficiais, sem tratar edições como um painel das mesmas empresas. Porte e setor são analisados separadamente; os seis grupos de atividade do arquivo público são mantidos. Não há estimação de produtividade individual, lucro atribuível à IA ou custo monetário de manutenção.
+Para comparar 2024 e 2025, usei os resultados das tabelas oficiais, sem considerar que as mesmas empresas participaram nos dois anos. Analisei o porte e o setor separadamente, mantendo os seis grupos de atividade da base pública. Os dados não permitem calcular quanto cada trabalhador passou a produzir, quanto as empresas lucraram com a IA ou quanto gastam para mantê-la.
 
-## Fontes e licença dos dados
+## Fontes 
 
 Núcleo de Informação e Coordenação do Ponto BR (NIC.br). TIC Empresas 2025: microdados com controle estatístico de confidencialidade, dicionário e tabelas, versão 1.0. https://cetic.br/pt/pesquisa/empresas/microdados/
 
 Núcleo de Informação e Coordenação do Ponto BR (NIC.br). TIC Empresas 2024: tabelas oficiais, versão 1.0. https://cetic.br/pt/arquivos/pesquisa/2024/empresas/
 
-Os dados e a documentação são disponibilizados sob CC BY 4.0, conforme os metadados da fonte. Manter atribuição e respeitar a licença dos arquivos de origem. A coleta da pesquisa não foi realizada pela autora deste projeto.
+Os dados e a documentação são disponibilizados sob licença CC BY 4.0, com atribuição ao NIC.br/Cetic.br. A coleta da edição de 2025 foi realizada pela instituição por meio de entrevistas telefônicas, entre fevereiro de 2025 e janeiro de 2026. Neste projeto, foram utilizados os dados públicos já disponibilizados para análise.
 
-## Limites da versão
-
-O apoio técnico e as contribuições autorais devem ser consolidados na declaração final do notebook. As interpretações incluídas precisam da revisão da autora. Para a entrega, execute a versão revisada em uma sessão nova do Colab e confira os requisitos e permissões.
 
