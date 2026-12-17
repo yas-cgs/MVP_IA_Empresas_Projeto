@@ -1,5 +1,7 @@
 # Como as empresas brasileiras se comportam em relação à IA
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Wq9IwZ1oUZe2FfGdjPZmwpj4ep97wx7c?usp=sharing)
+
 ## Crescimento da adoção, aplicações no trabalho e barreiras à implementação
 
 Projeto acadêmico descritivo com os microdados públicos da TIC Empresas 2025 e tabelas oficiais das edições 2024 e 2025, do Cetic.br/NIC.br.
