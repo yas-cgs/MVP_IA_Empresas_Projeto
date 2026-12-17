@@ -1,0 +1,25 @@
+{
+  "linhas_microdados": 4171,
+  "colunas_microdados": 327,
+  "colunas_selecionadas": 31,
+  "empresas_usuarias_ia": 1085,
+  "empresas_nao_usuarias_ia": 3086,
+  "nao_usuarias_com_modulo_barreiras_registrado": 1246,
+  "divergencias_de_fluxo_publico": {
+    "H13_registrada_com_todos_os_tipos_H9_99": 11,
+    "H13_registrada_em_empresa_usuaria": 0
+  },
+  "usuarias_com_aplicacoes_completas": 998,
+  "erros_dominios_ids_pesos": 0,
+  "maior_diferenca_micro_vs_oficial_pp": 0.01071693611266511,
+  "figuras": 5,
+  "interpretacoes_autora_incorporadas": false,
+  "template_oficial_aplicado": true,
+  "versoes": {
+    "Python": "3.11.14",
+    "pandas": "2.3.3",
+    "numpy": "2.4.0",
+    "matplotlib": "3.10.8",
+    "openpyxl": "3.1.5"
+  }
+}

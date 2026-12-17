@@ -1,0 +1,35 @@
+dominio,grupo,pct_sim_oficial,pct_nao_oficial,ano
+TOTAL,Total,12.94,87.06,2024
+PORTE,De 10 a 49 pessoas ocupadas,10.3,89.7,2024
+PORTE,De 50 a 249 pessoas ocupadas,29.27,70.73,2024
+PORTE,De 250 pessoas ocupadas ou mais,38.17,61.83,2024
+REGIÃO,Norte,12.86,87.14,2024
+REGIÃO,Nordeste,12.31,87.69,2024
+REGIÃO,Sudeste,12.73,87.27,2024
+REGIÃO,Sul,13.14,86.86,2024
+REGIÃO,Centro-Oeste,14.88,85.12,2024
+MERCADOS DE ATUAÇÃO,Indústria de transformação,12.156,87.844,2024
+MERCADOS DE ATUAÇÃO,Construção,9.094,90.906,2024
+MERCADOS DE ATUAÇÃO,"Comércio, reparação de veículos automotores e motocicletas",10.343,89.657,2024
+MERCADOS DE ATUAÇÃO,"Transporte, armazenagem e correio",13.511,86.489,2024
+MERCADOS DE ATUAÇÃO,Alojamento e alimentação,8.744,91.256,2024
+MERCADOS DE ATUAÇÃO,Informação e comunicação,38.242,61.758,2024
+MERCADOS DE ATUAÇÃO,"Atividades imobiliárias, atividades profissionais, científicas e técnicas, atividades administrativas e serviços complementares",20.025,79.975,2024
+MERCADOS DE ATUAÇÃO,"Artes, cultura, esporte e recreação, outras atividades de serviços",14.086,85.914,2024
+TOTAL,Total,17.46,82.54,2025
+PORTE,De 10 a 49 pessoas ocupadas,14.86,85.14,2025
+PORTE,De 50 a 249 pessoas ocupadas,32.25,67.75,2025
+PORTE,De 250 pessoas ocupadas ou mais,49.57,50.43,2025
+REGIÃO,Norte,21.91,78.09,2025
+REGIÃO,Nordeste,15.56,84.44,2025
+REGIÃO,Sudeste,18.86,81.14,2025
+REGIÃO,Sul,15.56,84.44,2025
+REGIÃO,Centro-Oeste,14.84,85.16,2025
+MERCADOS DE ATUAÇÃO,Indústria de transformação,14.221,85.779,2025
+MERCADOS DE ATUAÇÃO,Construção,14.284,85.716,2025
+MERCADOS DE ATUAÇÃO,"Comércio, reparação de veículos automotores e motocicletas",16.637,83.363,2025
+MERCADOS DE ATUAÇÃO,"Transporte, armazenagem e correio",16.459,83.541,2025
+MERCADOS DE ATUAÇÃO,Alojamento e alimentação,9.827,90.173,2025
+MERCADOS DE ATUAÇÃO,Informação e comunicação,48.876,51.124,2025
+MERCADOS DE ATUAÇÃO,"Atividades imobiliárias, atividades profissionais, científicas e técnicas, atividades administrativas e serviços complementares",24.296,75.704,2025
+MERCADOS DE ATUAÇÃO,"Artes, cultura, esporte e recreação, outras atividades de serviços",18.666,81.334,2025
