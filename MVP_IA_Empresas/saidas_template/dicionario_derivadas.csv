@@ -1,5 +1,0 @@
-variavel,tipo_e_unidade,regra
-porte,categoria de porte,"Rótulos de COD_PORTE, sem imputação"
-setor,categoria de atividade,Rótulos dos seis grupos de COD_CNAE do arquivo público
-regiao,categoria de região,Rótulos de COD_REGIAO
-qtd_aplicacoes_completas,"contagem, 0 a 7 aplicações",Soma de H10 apenas entre usuárias com sete respostas 0/1; ausente nos demais casos
